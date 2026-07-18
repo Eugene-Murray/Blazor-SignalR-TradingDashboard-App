@@ -1,5 +1,8 @@
 # Stock Market Dashboard with SignalR
 
+<img width="1167" height="702" alt="image" src="https://github.com/user-attachments/assets/03bddbf3-e8a1-47d5-a3ac-f5da6343f08e" />
+
+
 A real-time stock market dashboard built with Blazor and SignalR for live stock price updates.
 
 ## 📊 Features
