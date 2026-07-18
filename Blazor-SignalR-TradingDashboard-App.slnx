@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Blazor-SignalR-TradingDashboard-App.Client/Blazor-SignalR-TradingDashboard-App.Client.csproj" />
+  <Project Path="Blazor-SignalR-TradingDashboard-App/Blazor-SignalR-TradingDashboard-App.csproj" />
+</Solution>
